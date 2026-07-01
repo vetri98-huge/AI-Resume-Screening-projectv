@@ -1,78 +1,117 @@
-# 👋 Hi, I'm Vetri King
+<div align="center">
 
-### Aspiring AI & Machine Learning Engineer
+# 🚀 Hi, I'm Vetri Selvan
 
-Passionate about Artificial Intelligence, Machine Learning, Data Science, and Software Development. I enjoy building intelligent applications, solving real-world problems, and continuously learning emerging technologies.
+### 🤖 Aspiring AI & Machine Learning Engineer
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+Enthusiast;Machine+Learning+Learner;Future+AI%2FML+Engineer;Python+Developer" />
 
-## 🚀 About Me
-
-* 🎓 Student passionate about AI and ML
-* 🌱 Currently learning Machine Learning, Deep Learning, and Generative AI
-* 💻 Interested in Python, Data Science, and Intelligent Systems
-* 📚 Exploring NLP, Computer Vision, and Large Language Models
-* 🎯 Goal: To become a successful AI/ML Engineer
+</div>
 
 ---
 
-## 🛠️ Skills
+## 🌟 About Me
 
-**Programming Languages**
+<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-* Python
-* Java
-* C
+🔹 Passionate about Artificial Intelligence
 
-**AI & Machine Learning**
+🔹 Exploring Machine Learning and Deep Learning
 
-* Machine Learning
-* Deep Learning
-* Natural Language Processing
-* Data Analysis
+🔹 Building Projects using Python
 
-**Libraries & Frameworks**
+🔹 Interested in NLP and Generative AI
 
-* NumPy
-* Pandas
-* Scikit-Learn
-* TensorFlow
-* Streamlit
+🔹 Learning every day to become an AI Engineer
 
-**Tools**
+🔹 Open to internships and collaborations
 
-* Git
-* GitHub
-* VS Code
-* Jupyter Notebook
+<br>
 
 ---
 
-## 📈 Currently Learning
+# 🛠 Tech Stack
 
-* Machine Learning Algorithms
-* Deep Learning
-* Generative AI
-* Prompt Engineering
-* Model Deployment
-* Data Structures and Algorithms
+<p align="center">
 
----
+<img src="https://skillicons.dev/icons?i=python,java,c,tensorflow,pytorch,sklearn,pandas,numpy,git,github,vscode" />
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact)
+</p>
 
 ---
 
-## 📫 Connect With Me
+# 📊 GitHub Statistics
 
-* GitHub: https://github.com/YOUR_USERNAME
-* LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-* Email: [yourmail@example.com](mailto:yourmail@example.com)
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+
+</div>
 
 ---
 
-### 💡 "Learning today to build intelligent solutions for tomorrow."
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🚀 Currently Learning
+
+🧠 Machine Learning
+
+🧠 Deep Learning
+
+🧠 Generative AI
+
+🧠 Prompt Engineering
+
+🧠 Data Structures & Algorithms
+
+🧠 Large Language Models
+
+---
+
+# 🎯 Goals for 2026
+
+✅ Build 10 AI Projects
+
+✅ Contribute to Open Source
+
+✅ Complete AI/ML Certifications
+
+✅ Gain Internship Experience
+
+✅ Become an AI Engineer
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/vetri98-huge">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+
+<a href="mailto:kingvetri98@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ✨ Learning today, building intelligent systems for tomorrow ✨
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&color=blueviolet\&style=flat-square)
+
+</div>
