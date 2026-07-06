@@ -1,0 +1,68 @@
+from flask import Flask, request, render_template_string
+from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics.pairwise import cosine_similarity
+
+app = Flask(__name__)
+
+HTML = """
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Resume Screening</title>
+</head>
+<body>
+
+<h2>AI Resume Screening System</h2>
+
+<form method="POST">
+
+<label>Resume Text</label><br>
+<textarea name="resume" rows="10" cols="70"></textarea>
+
+<br><br>
+
+<label>Job Description</label><br>
+<textarea name="job" rows="10" cols="70"></textarea>
+
+<br><br>
+
+<input type="submit" value="Check Match">
+
+</form>
+
+{% if score is not none %}
+
+<h3>Match Score : {{score}}%</h3>
+
+{% endif %}
+
+</body>
+</html>
+"""
+
+@app.route("/", methods=["GET", "POST"])
+def home():
+
+    score = None
+
+    if request.method == "POST":
+
+        resume = request.form["resume"]
+
+        job = request.form["job"]
+
+        vectorizer = TfidfVectorizer()
+
+        vectors = vectorizer.fit_transform([resume, job])
+
+        similarity = cosine_similarity(vectors)
+
+        score = round(similarity[0][1] * 100, 2)
+
+    return render_template_string(
+        HTML,
+        score=score
+    )
+
+if __name__ == "__main__":
+    app.run(debug=True)
